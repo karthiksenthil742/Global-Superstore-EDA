@@ -1,17 +1,35 @@
-# Global Superstore – Exploratory Data Analysis
+# 🌍 Global Superstore – Exploratory Data Analysis
 
-## Project Overview
-This project focuses on performing Exploratory Data Analysis (EDA) on the Global Superstore dataset to identify sales patterns, profitability trends, customer behaviour and business insights.
+An end-to-end Exploratory Data Analysis (EDA) project using Python to investigate global retail sales, profitability, customer segments, product categories and business trends.
 
-## Objectives
-- Understand dataset structure and characteristics.
-- Perform data quality assessment.
+## 📌 Project Overview
+
+This project explores the Global Superstore dataset to identify meaningful patterns, relationships and business insights through statistical analysis and data visualization.
+
+The analysis focuses on understanding business performance across different markets, product categories, customer segments and shipping operations.
+
+## 🎯 Project Objectives
+
+- Understand the dataset structure and characteristics.
+- Perform data quality assessment and preprocessing.
 - Analyze numerical and categorical variables.
-- Identify relationships using correlation analysis.
-- Explore sales and profit performance.
-- Generate actionable business insights.
+- Identify relationships between business metrics.
+- Explore sales and profitability trends.
+- Generate meaningful business insights and recommendations.
 
-## Tools & Technologies
+## 📊 Dataset Overview
+
+| Attribute | Details |
+|---|---:|
+| Total Records | 51,290 |
+| Total Columns | 27 |
+| Countries | 147 |
+| Unique Customers | 4,873 |
+| Unique Orders | 25,035 |
+| Analysis Period | 2011–2014 |
+
+## 🛠️ Tools & Technologies
+
 - Python
 - Google Colab
 - Pandas
@@ -19,38 +37,103 @@ This project focuses on performing Exploratory Data Analysis (EDA) on the Global
 - Matplotlib
 - Seaborn
 
-## Dataset Overview
-- Records: 51,290
-- Features: 27
-- Countries: 147
-- Order period: 2011–2014
+## 📈 Key Performance Indicators
 
-## Key Findings
-- Total Sales: 12,642,905
-- Total Profit: 1,467,457.29
-- Total Quantity Sold: 178,312
-- Unique Orders: 25,035
-- Overall Profit Margin: 11.61%
+| Business Metric | Value |
+|---|---:|
+| Total Sales | 12,642,905 |
+| Total Profit | 1,467,457.29 |
+| Total Quantity Sold | 178,312 |
+| Unique Orders | 25,035 |
+| Overall Profit Margin | 11.61% |
 
-## Key Insights
-- Technology generated the highest sales.
-- APAC was the leading market by sales.
-- Consumer was the highest sales-generating customer segment.
+## 🔍 Analysis Performed
+
+1. Data Loading and Inspection
+2. Data Cleaning and Quality Assessment
+3. Univariate Analysis
+4. Bivariate Analysis
+5. Multivariate Analysis
+6. Correlation Analysis
+7. Business Performance Analysis
+8. Key Insights and Recommendations
+
+## 💡 Key Business Insights
+
+- Technology generated the highest total sales among product categories.
+- APAC recorded the highest sales among markets.
+- Consumer was the leading customer segment by sales.
 - 2014 recorded the highest annual sales.
-- Furniture had the lowest category profit margin.
+- Technology achieved the highest category profit margin at 13.99%.
+- Furniture recorded the lowest category profit margin at 6.94%.
+- Discounts showed a negative relationship with profit.
 
-## Project Structure
+## 📉 Visualizations
+
+The project includes visualizations to explore:
+- Sales and profit distributions.
+- Category and segment comparisons.
+- Sales and profit relationships.
+- Discount and profitability relationships.
+- Correlation between numerical variables.
+- Business performance trends.
+
+**Example visualization:**
+
+![Sales vs Profit](visualizations/sales_vs_profit.png)
+
+Explore the complete collection in the [Visualizations folder](visualizations/).
+
+## 📁 Project Structure
+
 ```text
 Global-Superstore-EDA/
+│
 ├── Global_Superstore_EDA.ipynb
 ├── README.md
 ├── requirements.txt
-├── dataset/
-│   └── README.md
+│
 ├── visualizations/
+│   ├── sales_vs_profit.png
+│   └── Other visualization images
+│
 └── report/
     └── EDA_Report.pdf
 ```
 
-## Conclusion
-The analysis uncovered meaningful patterns in sales, profitability, customer segments, product categories and shipping operations. It demonstrates the use of statistical analysis and visualization to support data-driven business understanding.
+## 🚀 How to Run
+
+1. Open the Jupyter Notebook using Google Colab.
+2. Upload the Global Superstore dataset ZIP file when prompted.
+3. Install the required Python libraries if necessary.
+4. Execute the notebook cells sequentially.
+5. Explore the generated analysis and visualizations.
+
+Install dependencies locally using:
+
+```bash
+pip install -r requirements.txt
+```
+
+## 📄 Project Deliverables
+
+- [EDA Jupyter Notebook](Global_Superstore_EDA.ipynb)
+- [Complete EDA Report (PDF)](report/EDA_Report.pdf)
+- [Project Visualizations](visualizations/)
+- [Python Dependencies](requirements.txt)
+
+## 📝 Conclusion
+
+This project demonstrates the application of Exploratory Data Analysis techniques to transform raw retail transaction data into meaningful business insights.
+
+Through statistical summaries, data visualization and correlation analysis, the project highlights important patterns in sales, profitability, customer behaviour and business performance.
+
+The project strengthened practical skills in Python-based data analysis, data exploration, visualization and analytical interpretation.
+
+---
+
+**Project Category:** Data Analytics | Exploratory Data Analysis
+
+**Tools:** Python | Pandas | NumPy | Matplotlib | Seaborn
+
+**Repository:** Global Superstore EDA
